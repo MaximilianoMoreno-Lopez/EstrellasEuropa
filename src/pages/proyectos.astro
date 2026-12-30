@@ -8,6 +8,42 @@ const ICON = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 const proyectos = [
   {
     badge: 'Erasmus+ KA152',
+    accent: 'var(--accent-dark)',
+    title: 'REAL',
+    status: 'Recién aprobado',
+    statusColor: 'var(--c-magec-ink)',
+    icon: `<svg ${ICON}><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="m8.2 11 2 2 3.8-4"/></svg>`,
+    lead: 'Real or Rendered? Youth, AI and Disinformation es un intercambio juvenil coordinado por la federación, con organizaciones de Chequia, Polonia, Ucrania, Turquía y Siria. Se celebrará en Madrid en primavera de 2027.',
+    points: [
+      '30 jóvenes de 18 a 25 años de seis países, al menos 20 de ellos con menos oportunidades.',
+      'Laboratorios para entender la inteligencia artificial y verificar imágenes, audios y noticias.',
+      'Acciones locales de cada grupo con otros jóvenes al volver a casa.',
+      'Una guía abierta con las actividades, publicada en siete lenguas.',
+    ],
+    tags: ['Intercambio juvenil', 'Inteligencia artificial', 'Desinformación', 'Madrid'],
+    href: `${base}/actualidad/real-y-ember-concedidos/`,
+    hrefLabel: 'Leer la noticia',
+  },
+  {
+    badge: 'Erasmus+ KA153',
+    accent: 'var(--c-sur)',
+    title: 'EMBER',
+    status: 'Recién aprobado',
+    statusColor: 'var(--c-magec-ink)',
+    icon: `<svg ${ICON}><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0Z"/><path d="M12 9v8"/><path d="M18 5h3M18 9h2"/></svg>`,
+    lead: 'Proyecto de nuestra entidad miembro Estrellas del Sur, que coordina a siete organizaciones europeas. Su actividad central es un curso de formación en Córdoba, en junio de 2027, sobre desigualdad ambiental y trabajo con jóvenes.',
+    points: [
+      '24 trabajadores juveniles de ocho países, tres por organización.',
+      'Paseos para observar con jóvenes el riesgo de calor en la ciudad y de incendio junto al monte.',
+      'Ocho paseos locales y ocho diálogos con responsables públicos o personal técnico después del curso.',
+    ],
+    tags: ['Formación', 'Desigualdad ambiental', 'Clima', 'Córdoba'],
+    href: 'https://estrellasdelsur.eu/proyectos/ember/',
+    hrefLabel: 'Ver la ficha en Estrellas del Sur',
+    external: true,
+  },
+  {
+    badge: 'Erasmus+ KA152',
     accent: 'var(--c-murcia)',
     title: 'Frames of Us',
     status: 'En preparación',
@@ -88,7 +124,7 @@ const acciones = [
 
 <BaseLayout
   title="Proyectos"
-  description="Proyectos europeos de la Federación Estrellas de Europa: NEST (movilidad Erasmus+ KA153), 2Fast2Innovative (formación en emprendimiento social en Portugal) y Decide con Información, proyecto del Cuerpo Europeo de Solidaridad."
+  description="Proyectos europeos de la Federación Estrellas de Europa: REAL (intercambio juvenil sobre IA y desinformación), EMBER (formación ambiental en Córdoba), NEST (movilidad Erasmus+ KA153), 2Fast2Innovative (formación en emprendimiento social en Portugal) y Decide con Información, proyecto del Cuerpo Europeo de Solidaridad."
 >
   <div class="page-hero" style="--ph-c: var(--logo-blue-l)">
     <StarPieces variant="outline" highlight={['blue']} class="ph-star" />

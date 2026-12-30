@@ -3,6 +3,36 @@ const ICON = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const proyectos = [
   {
+    id: 'real',
+    badge: 'Erasmus+ KA152',
+    badgeColor: '#a83e20',
+    title: 'REAL',
+    org: 'Intercambio juvenil · Madrid',
+    status: 'Recién aprobado',
+    statusColor: '#8a6410',
+    description: 'Real or Rendered? Youth, AI and Disinformation. Intercambio juvenil coordinado por la federación que reunirá en Madrid, en primavera de 2027, a treinta jóvenes de seis países para entender la inteligencia artificial y aprender a verificar lo que ven en sus pantallas.',
+    tags: ['Intercambio juvenil', 'Inteligencia artificial', 'Desinformación', 'Madrid'],
+    icon: `<svg ${ICON}><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="m8.2 11 2 2 3.8-4"/></svg>`,
+    highlight: false,
+    href: `${base}/actualidad/real-y-ember-concedidos/`,
+    hrefLabel: 'Leer la noticia',
+  },
+  {
+    id: 'ember',
+    badge: 'Erasmus+ KA153',
+    badgeColor: 'var(--c-sur)',
+    title: 'EMBER',
+    org: 'Curso de formación · Córdoba',
+    status: 'Recién aprobado',
+    statusColor: '#8a6410',
+    description: 'Proyecto de nuestra entidad miembro Estrellas del Sur. En junio de 2027, veinticuatro trabajadores juveniles de ocho países aprenderán en Córdoba a observar con jóvenes el riesgo de calor e incendio de su propio territorio.',
+    tags: ['Formación', 'Desigualdad ambiental', 'Córdoba'],
+    icon: `<svg ${ICON}><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0Z"/><path d="M12 9v8"/><path d="M18 5h3M18 9h2"/></svg>`,
+    highlight: false,
+    href: 'https://estrellasdelsur.eu/proyectos/ember/',
+    hrefLabel: 'Ver la ficha en Estrellas del Sur',
+  },
+  {
     id: 'frames',
     badge: 'Erasmus+ KA152',
     badgeColor: '#6b3a8a',
@@ -103,9 +133,12 @@ const proyectos = [
 .proyectos-section { background: var(--sand); }
 .proyectos-header { margin-bottom: var(--space-head); }
 .proyectos-grid {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1.5rem;
 }
+/* Cinco tarjetas: dos anchas arriba y tres debajo. */
+.proyecto-card { grid-column: span 2; }
+.proyecto-card:nth-child(-n+2) { grid-column: span 3; }
 
 .proyecto-card {
   position: relative;
@@ -175,10 +208,11 @@ const proyectos = [
 
 @media (max-width: 1060px) {
   .proyectos-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proyecto-card, .proyecto-card:nth-child(-n+2) { grid-column: auto; }
   .proyecto-card:first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 720px) {
-  .proyectos-grid { grid-template-columns: 1fr; }
+  .proyectos-grid { grid-template-columns: minmax(0, 1fr); }
   .proyecto-card { padding: 1.5rem 1.35rem; }
 }
 </style>
