@@ -26,6 +26,24 @@ const proyectos = [
   },
   {
     badge: 'Erasmus+ KA153',
+    accent: 'var(--c-blue)',
+    title: 'ACCESS-YW',
+    status: 'Recién aprobado',
+    statusColor: 'var(--c-magec-ink)',
+    icon: `<svg ${ICON}><circle cx="12" cy="4" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5"/><path d="M12 10v5"/><path d="m8.5 21 3.5-6 3.5 6"/></svg>`,
+    lead: 'Accessible Youth Work through Inclusive Design es un curso de formación para trabajadores juveniles que coordina la federación con organizaciones de Rumanía, Turquía, Alemania, Chequia, Portugal y Chipre. Está previsto en Madrid en primavera de 2027.',
+    points: [
+      'Diseñar actividades accesibles desde el principio, en lugar de adaptarlas después.',
+      'Cada participante trae una actividad real de su organización y la rediseña durante el curso.',
+      'Cada organización pone en práctica al menos dos actividades inclusivas a la vuelta.',
+      'Un manual digital abierto y accesible con las herramientas del proyecto.',
+    ],
+    tags: ['Formación', 'Accesibilidad', 'Discapacidad', 'Madrid'],
+    href: `${base}/actualidad/access-yw-concedido/`,
+    hrefLabel: 'Leer la noticia',
+  },
+  {
+    badge: 'Erasmus+ KA153',
     accent: 'var(--c-sur)',
     title: 'EMBER',
     status: 'Recién aprobado',
@@ -41,6 +59,23 @@ const proyectos = [
     href: 'https://estrellasdelsur.eu/proyectos/ember/',
     hrefLabel: 'Ver la ficha en Estrellas del Sur',
     external: true,
+  },
+  {
+    badge: 'Erasmus+ KA210',
+    accent: 'var(--c-rioja)',
+    title: 'Rural Identities',
+    status: 'Aprobado',
+    statusColor: 'var(--c-magec-ink)',
+    icon: `<svg ${ICON}><path d="M3 20h18"/><path d="m4 20 5-9 4 6 2.5-4L20 20"/><circle cx="17" cy="6" r="2"/></svg>`,
+    lead: 'Asociación a pequeña escala de nuestra entidad miembro Horizonte Rioja con Anellodebole (Italia) y Hawk Stars (Portugal). Durante 2027 usará el arte para acercar a la juventud a los territorios rurales.',
+    points: [
+      'Dos campamentos artísticos para jóvenes de 18 a 25 años, con una representación abierta al pueblo.',
+      'Talleres comunitarios en las zonas rurales de cada organización, con vecinos de distintas edades.',
+      'Una visita de estudio en Portugal para trabajadores juveniles.',
+    ],
+    tags: ['Cooperación', 'Juventud rural', 'Arte', 'La Rioja'],
+    href: `${base}/actualidad/rural-identities-horizonte-rioja/`,
+    hrefLabel: 'Leer la noticia',
   },
   {
     badge: 'Erasmus+ KA152',
@@ -124,7 +159,7 @@ const acciones = [
 
 <BaseLayout
   title="Proyectos"
-  description="Proyectos europeos de la Federación Estrellas de Europa: REAL (intercambio juvenil sobre IA y desinformación), EMBER (formación ambiental en Córdoba), NEST (movilidad Erasmus+ KA153), 2Fast2Innovative (formación en emprendimiento social en Portugal) y Decide con Información, proyecto del Cuerpo Europeo de Solidaridad."
+  description="Proyectos europeos de la Federación Estrellas de Europa: REAL (intercambio juvenil sobre IA y desinformación), ACCESS-YW (formación en accesibilidad), EMBER (formación ambiental en Córdoba), Rural Identities (arte y juventud rural), NEST (movilidad Erasmus+ KA153), 2Fast2Innovative (formación en emprendimiento social en Portugal) y Decide con Información, proyecto del Cuerpo Europeo de Solidaridad."
 >
   <div class="page-hero" style="--ph-c: var(--logo-blue-l)">
     <StarPieces variant="outline" highlight={['blue']} class="ph-star" />
