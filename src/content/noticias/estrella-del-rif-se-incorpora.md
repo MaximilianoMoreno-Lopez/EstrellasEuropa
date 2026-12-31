@@ -35,8 +35,8 @@ aprobados por el INJUVE en la convocatoria 2026:
 
 - **Democracia sin barreras** (KA154-YOU), sobre participación política inclusiva,
   con 30 jóvenes y un consorcio de seis entidades socias.
-- **Melilla is Europe** (KA155-YOU), acción de inclusión de DiscoverEU, con 15
-  jóvenes de 18 a 21 años en tres grupos de viaje por Europa.
+- **Melilla is Europe** (KA155-YOU), acción de inclusión de DiscoverEU, con 5
+  jóvenes de 18 a 21 años en un viaje en grupo por Europa.
 
 Son proyectos propios de Estrella del Rif, no de la federación, pero forman parte
 del bagaje que aporta a la red.
